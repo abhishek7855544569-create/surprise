@@ -1,0 +1,712 @@
+/* ==========================================
+   RESET
+========================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html,body{
+    width:100%;
+    height:100%;
+    font-family:'Poppins',sans-serif;
+    overflow-x:hidden;
+    overflow-y: auto;
+}
+
+/* ==========================================
+   BODY
+========================================== */
+
+body{
+    background:linear-gradient(135deg,#13001f,#25003b,#0e0016);
+    color:white;
+}
+
+/* ==========================================
+   PAGES
+========================================== */
+
+.page{
+    width:100%;
+    height:100vh;
+    display:none;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    text-align:center;
+    padding:20px;
+}
+
+.page.active{
+    display:flex;
+}
+
+/* ==========================================
+   LOADER
+========================================== */
+
+#loader{
+    position:fixed;
+    inset:0;
+    background:#120018;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    z-index:99999;
+}
+
+.loader-box{
+    text-align:center;
+}
+
+.loader-box .heart{
+    font-size:70px;
+    animation:heartbeat 1s infinite;
+}
+
+.loader-box h2{
+    margin-top:20px;
+    font-size:28px;
+}
+
+@keyframes heartbeat{
+
+0%{transform:scale(1);}
+50%{transform:scale(1.2);}
+100%{transform:scale(1);}
+
+}
+
+/* ==========================================
+   PASSWORD PAGE
+========================================== */
+
+.password-card{
+
+    width:380px;
+
+    max-width:90%;
+
+    padding:40px;
+
+    border-radius:20px;
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(12px);
+
+    box-shadow:0 0 30px rgba(255,105,180,.4);
+
+}
+
+.password-card h1{
+
+    font-size:42px;
+
+    margin-bottom:15px;
+
+}
+
+.password-card p{
+
+    color:#ffd6ec;
+
+    margin-bottom:20px;
+
+}
+
+.password-card input{
+
+    width:100%;
+
+    padding:15px;
+
+    border:none;
+
+    outline:none;
+
+    border-radius:10px;
+
+    font-size:18px;
+
+    margin-bottom:20px;
+
+}
+
+.password-card button{
+
+    width:100%;
+
+    padding:15px;
+
+    border:none;
+
+    cursor:pointer;
+
+    border-radius:10px;
+
+    font-size:18px;
+
+    color:white;
+
+    background:#ff4da6;
+
+    transition:.3s;
+
+}
+
+.password-card button:hover{
+
+    background:#ff69b4;
+
+    transform:scale(1.03);
+
+}
+
+#error{
+
+    color:#ff8080;
+
+    margin-top:15px;
+
+}
+
+/* ==========================================
+   WELCOME PAGE
+========================================== */
+
+.welcome-content{
+
+    max-width:750px;
+
+}
+
+.welcome-content h1{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:90px;
+
+    color:white;
+
+    text-shadow:0 0 20px hotpink;
+
+}
+
+.welcome-content h2{
+
+    font-size:36px;
+
+    margin-top:15px;
+
+}
+
+.welcome-content p{
+
+    margin:30px 0;
+
+    font-size:20px;
+
+    color:#ffd6ec;
+
+}
+
+#startBtn{
+
+    border:none;
+
+    cursor:pointer;
+
+    padding:18px 50px;
+
+    border-radius:50px;
+
+    font-size:20px;
+
+    color:white;
+
+    background:linear-gradient(45deg,#ff4da6,#ff8ac9);
+
+    box-shadow:0 0 25px hotpink;
+
+    transition:.35s;
+
+}
+
+#startBtn:hover{
+
+    transform:scale(1.08);
+
+    box-shadow:0 0 40px hotpink;
+
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media(max-width:768px){
+
+.welcome-content h1{
+
+font-size:60px;
+
+}
+
+.welcome-content h2{
+
+font-size:26px;
+
+}
+
+.password-card{
+
+padding:30px;
+
+}
+
+}
+/* ==========================================
+   GALLERY PAGE
+========================================== */
+
+.title{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:70px;
+
+    margin-bottom:40px;
+
+    text-shadow:0 0 20px hotpink;
+
+}
+
+.slider{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:20px;
+
+    width:90%;
+
+    max-width:1000px;
+
+}
+
+.slides{
+    width: 100%;
+    max-width: 750px; /*750*/
+    height: 620px;   /* Pehle 420px tha */
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.slide{
+
+ width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+    
+    background: #2b003d;
+
+    display:none;
+
+}
+
+.slide.active{
+
+    display:block;
+
+}
+
+.prev,
+.next{
+
+    width:60px;
+
+    height:60px;
+
+    border:none;
+
+    cursor:pointer;
+
+    border-radius:50%;
+
+    color:white;
+
+    font-size:22px;
+
+    background:#ff4da6;
+
+    transition:.3s;
+
+}
+
+.prev:hover,
+.next:hover{
+
+    transform:scale(1.1);
+
+    background:#ff69b4;
+
+}
+
+#nextToCake{
+
+    margin-top:40px;
+
+    padding:18px 50px;
+
+    border:none;
+
+    border-radius:50px;
+
+    cursor:pointer;
+
+    color:white;
+
+    font-size:20px;
+
+    background:linear-gradient(45deg,#ff4da6,#ff8ac9);
+
+    box-shadow:0 0 25px hotpink;
+
+    transition:.3s;
+
+}
+
+#nextToCake:hover{
+
+    transform:scale(1.08);
+
+}
+
+/* ==========================================
+   CAKE PAGE
+========================================== */
+
+#cake h1{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:70px;
+
+    margin-bottom:15px;
+
+}
+
+#cake p{
+
+    font-size:22px;
+
+    color:#ffd6ec;
+
+    margin-bottom:30px;
+
+}
+
+#birthdayCake{
+
+    width:320px;
+
+    cursor:pointer;
+
+    transition:.4s;
+
+    filter:drop-shadow(0 0 20px hotpink);
+
+}
+
+#birthdayCake:hover{
+
+    transform:scale(1.08);
+
+}
+
+/* ==========================================
+   FIREWORK PAGE
+========================================== */
+
+#fireworks{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+#fireworksCanvas{
+
+    position:absolute;
+
+    inset:0;
+
+    width:100%;
+
+    height:100%;
+
+}
+
+.firework-content{
+
+    position:relative;
+
+    z-index:2;
+
+}
+
+.firework-content h1{
+
+    font-size:72px;
+
+    font-family:'Great Vibes',cursive;
+
+    text-shadow:0 0 20px hotpink;
+
+}
+
+.firework-content p{
+
+    margin:30px auto;
+
+    max-width:700px;
+
+    font-size:22px;
+
+    line-height:1.8;
+
+}
+
+#giftBtn{
+
+    margin-top:20px;
+
+    padding:18px 45px;
+
+    border:none;
+
+    border-radius:50px;
+
+    cursor:pointer;
+
+    color:white;
+
+    font-size:20px;
+
+    background:linear-gradient(45deg,#ff4da6,#ff8ac9);
+
+    box-shadow:0 0 25px hotpink;
+
+}
+
+/* ==========================================
+   FINAL PAGE
+========================================== */
+
+.final-card{
+
+    width:700px;
+
+    max-width:90%;
+
+    padding:50px;
+
+    border-radius:25px;
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(15px);
+
+    box-shadow:0 0 35px rgba(255,105,180,.45);
+
+}
+
+.final-card h2{
+
+    font-size:36px;
+
+}
+
+.final-card h1{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:80px;
+
+    margin:20px 0;
+
+    text-shadow:0 0 20px hotpink;
+
+}
+
+.final-card p{
+
+    font-size:24px;
+
+    line-height:2;
+
+}
+
+#restartBtn{
+
+    margin-top:35px;
+
+    padding:18px 45px;
+
+    border:none;
+
+    border-radius:50px;
+
+    cursor:pointer;
+
+    color:white;
+
+    font-size:20px;
+
+    background:linear-gradient(45deg,#ff4da6,#ff8ac9);
+
+    box-shadow:0 0 25px hotpink;
+
+    transition:.3s;
+
+}
+
+#restartBtn:hover{
+
+    transform:scale(1.08);
+
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media(max-width:768px){
+
+.title{
+
+font-size:45px;
+
+}
+
+.slider{
+
+flex-direction:column;
+
+}
+
+.slides{
+
+width:100%;
+
+height:260px;
+
+}
+
+.prev,
+.next{
+
+width:50px;
+
+height:50px;
+
+}
+
+#birthdayCake{
+
+width:220px;
+
+}
+
+.firework-content h1{
+
+font-size:48px;
+
+}
+
+.final-card h1{
+
+font-size:55px;
+
+}
+
+.final-card p{
+
+font-size:18px;
+
+}
+
+}
+/*====================================
+PREMIUM FLOATING EFFECTS
+====================================*/
+
+#effects-container{
+    position:fixed;
+    inset:0;
+    overflow:hidden;
+    pointer-events:none;
+    z-index:999;
+}
+
+.effect{
+    position:absolute;
+    bottom:-80px;
+    animation:floatUp linear forwards;
+    filter:drop-shadow(0 0 8px rgba(255,255,255,.8));
+    user-select:none;
+    will-change:auto;
+    pointer-events: none;
+    transform: translateZ(0);
+}
+
+@keyframes floatUp{
+
+    0%{
+        transform:translateY(0) translateX(0) rotate(0deg) scale(.6);
+        opacity:0;
+    }
+
+    10%{
+        opacity:1;
+    }
+
+    100%{
+        transform:
+        translateY(-120vh)
+        translateX(var(--move))
+        rotate(360deg)
+        scale(1.4);
+        opacity:0;
+    }
+
+}
+
+@media (max-width:768px){
+
+    .slides{
+        height:550px;
+    }
+
+}
+@media (max-width:768px){
+
+    .slider{
+        width:95%;
+    }
+
+    .slides{
+        height:550px;
+    }
+
+}

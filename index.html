@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Happy Birthday ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Great+Vibes&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+
+</head>
+
+<body>
+    <div id="effects-container"></div>
+
+    <!-- ========================= -->
+    <!-- Loader -->
+    <!-- ========================= -->
+
+    <div id="loader">
+
+        <div class="loader-box">
+
+            <div class="heart">❤️</div>
+
+            <h2>Preparing Your Surprise...</h2>
+
+        </div>
+
+    </div>
+
+    <!-- ========================= -->
+    <!-- Password Page -->
+    <!-- ========================= -->
+
+    <section id="passwordPage" class="page active">
+
+        <div class="password-card">
+
+            <h1>🔒 Secret Surprise</h1>
+
+            <p>Enter Password</p>
+
+            <input type="password" id="passwordInput" placeholder="Password">
+
+            <button id="unlockBtn">
+
+                Unlock ❤️
+
+            </button>
+
+            <p id="error"></p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ========================= -->
+    <!-- Welcome Page -->
+    <!-- ========================= -->
+
+
+    <section id="welcome" class="page">
+
+        <div class="welcome-content">
+
+            <h1>Welcome</h1>
+
+            <h2>To A Special Birthday Surprise ❤️</h2>
+
+            <p>Someone very special is waiting for you...</p>
+
+            <button id="startBtn">
+
+                Click Here 🎁
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- CSS -->
+
+
+    <!-- ========================= -->
+    <!-- Gallery Page -->
+    <!-- ========================= -->
+
+    <section id="gallery" class="page">
+
+        <h1 class="title">
+            Happy Birthday Princess❤️🧁✨
+        </h1>
+
+        <div class="slider">
+
+            <button class="prev">
+                <i class="fa-solid fa-chevron-left"></i>
+            </button>
+
+            <div class="slides">
+
+                <img src="1.jpg" class="slide active">
+
+                <img src="2.jpg" class="slide">
+
+                <img src="3.jpg" class="slide">
+
+                <img src="4.jpg" class="slide">
+
+                <img src="5.jpg" class="slide">
+
+                <img src="6.jpg" class="slide">
+
+                <img src="7.jpg" class="slide">
+
+                <img src="8.jpg" class="slide">
+
+            </div>
+
+            <button class="next">
+                <i class="fa-solid fa-chevron-right"></i>
+            </button>
+
+        </div>
+
+        <button id="nextToCake">
+
+            Celebrate Your Birthday 🎂
+
+        </button>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- Cake Page -->
+    <!-- ========================= -->
+
+    <section id="cake" class="page">
+
+        <h1>🎂 Make A Wish</h1>
+
+        <p>Tap The Cake</p>
+
+        <img src="cake.png" id="birthdayCake" alt="Cake">
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- Firework Page -->
+    <!-- ========================= -->
+
+    <section id="fireworks" class="page">
+
+        <canvas id="fireworksCanvas"></canvas>
+
+        <div class="firework-content">
+
+            <h1>Happy Birthday princess 🎉</h1>
+
+            <p>
+                Happy Birthday once again, meri princess. 👑❤️
+                May your smile always shine brighter than the stars,
+                and may every new year of your life bring countless reasons to smile.
+                
+
+            </p>
+
+            <button id="giftBtn">
+
+                Open Surprise 🎁
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- Final Page -->
+    <!-- ========================= -->
+
+    <section id="final" class="page">
+
+        <div class="final-card">
+
+
+
+            <h1>For U ❤️</h1>
+
+            <p>
+
+               HAPPY BIRTHDAY MADAM JI 🎂🥳🎉
+                Jab se aap meri zindagi me aayi ho...🩷 
+                tab se har din me ek alag si khushi aa gaya he...
+                aapki muskaan meri sabse pasandida cheez hai...
+                 aur aapki khushi meri sabse badi dua...
+                 Main hamesha aapke saath rahna cahta hu...🩷 
+                 har khushi me, har mushkil me...🩷 
+                 Chahe hum kitna bhi buddhe jaye, halaat badal jayein,
+                  lekin meri respect, care aur pyaar aapke liye kabhi kam nahi hoga...🩷🩷
+
+            </p>
+
+            <button id="restartBtn">
+
+                Watch Again ❤️
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- Background Music -->
+    <!-- ========================= -->
+
+    <audio id="birthdaySong" loop>
+
+        <source src="birthday.mp3" type="audio/mpeg">
+
+    </audio>
+
+    <!-- ========================= -->
+    <!-- JavaScript -->
+    <!-- ========================= -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
